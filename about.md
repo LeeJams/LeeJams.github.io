@@ -63,7 +63,7 @@ comments: false
             <span class="profile-store-links__label">App Store <span class="profile-store-links__caption">전체 보기</span></span>
             <span class="profile-store-links__arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="https://play.google.com/store/apps/collection/cluster?gsr=SlJqGDFjMDBLMU5GR3R4bS8wbGdKLysycFE9PbICMgoVChFpby5sZWVqYW0uRmx1eGlsZRAHEhcIAhITNTUyOTI1NTg2NzgzNzMxNTgxMRgAsBIA:S:ANO1ljLdG_s" target="_blank" rel="noopener">
+          <a href="https://play.google.com/store/apps/developer?id=LeeJam" target="_blank" rel="noopener">
             <img class="profile-store-links__icon" src="{{ '/assets/img/stores/google-play.svg' | relative_url }}" alt="" width="32" height="32" decoding="async" />
             <span class="profile-store-links__label">Google Play <span class="profile-store-links__caption">전체 보기</span></span>
             <span class="profile-store-links__arrow" aria-hidden="true">↗</span>
